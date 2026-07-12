@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ceremony Program QR</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500;600&display=swap');
+
+  * { box-sizing: border-box; }
+
+  html, body {
+    height: 100%;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    background: #ffffff;
+    font-family: 'Jost', sans-serif;
+    color: #4a4a48;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+  }
+
+  .wrap {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 60px 56px;
+    text-align: center;
+  }
+
+  .title {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 500;
+    font-size: 68px;
+    line-height: 1.05;
+    color: #8A6C52;
+    margin: 0 0 18px 0;
+  }
+
+  .scan-here {
+    font-size: 20px;
+    font-weight: 600;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    color: #3b541d;
+    margin: 0 0 36px 0;
+  }
+
+  .qr-code {
+    width: 340px;
+    height: 340px;
+    margin: 0 auto 36px auto;
+    display: block;
+  }
+
+  .names {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 20px;
+    color: #4a4a48;
+  }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+
+  <h1 class="title">Ceremony Program</h1>
+  <div class="scan-here">Scan Here</div>
+
+  <img class="qr-code" src="qr_code.png" alt="QR code for the ceremony program">
+
+  <div class="names">Luraine &amp; Cameron &middot; July 15, 2026</div>
+
+</div>
+
+</body>
+</html>
